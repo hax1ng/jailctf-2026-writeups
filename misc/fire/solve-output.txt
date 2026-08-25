@@ -1,0 +1,5 @@
+b'Enter your code (end with an EOF):\n> > > > > > > > > > > Failed to initialize Crashpad.  Crash reporting will not be available.  Cause: while locating crashpad handler: unable to locate crashpad handler executable\n\nERR timed out'
+Enter your code (end with an EOF):
+> > > > > > > > > > > Failed to initialize Crashpad.  Crash reporting will not be available.  Cause: while locating crashpad handler: unable to locate crashpad handler executable
+
+ERR timed out

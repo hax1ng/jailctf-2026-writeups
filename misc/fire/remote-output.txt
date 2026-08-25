@@ -1,0 +1,14 @@
+b'Enter your code (end with an EOF):\n> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > Failed to initialize Crashpad.  Crash reporting will not be available.  Cause: while locating crashpad handler: unable to locate crashpad handler executable\nABORT: oss/modular/mojo/stdlib/std/python/_cpython.mojo:1530:18: Failed to load libpython from :\ndlopen failed: PyErr_GetRaisedException is not available in this Python version: cannot open shared object file: No such file or directory\nStack dump without symbol names (ensure you have llvm-symbolizer in your PATH or set the environment var `LLVM_SYMBOLIZER_PATH` to point to it):\n0  libKGENCompilerRTShared.so 0x00007f93f344f33b\n1  libKGENCompilerRTShared.so 0x00007f93f344c4a6\n2  libKGENCompilerRTShared.so 0x00007f93f3450127\n3  libc.so.6                  0x00007f93f4d2cdf0\n4  (error)                    0x00007f93e000b5cb\n/usr/local/bin/mojo: error: execution crashed\nTo get a symbolicated stack trace, compile your program using `mojo build` with debug info enabled (e.g., `-debug-level=line-tables`) and execute it separately.\n'
+Enter your code (end with an EOF):
+> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > Failed to initialize Crashpad.  Crash reporting will not be available.  Cause: while locating crashpad handler: unable to locate crashpad handler executable
+ABORT: oss/modular/mojo/stdlib/std/python/_cpython.mojo:1530:18: Failed to load libpython from :
+dlopen failed: PyErr_GetRaisedException is not available in this Python version: cannot open shared object file: No such file or directory
+Stack dump without symbol names (ensure you have llvm-symbolizer in your PATH or set the environment var `LLVM_SYMBOLIZER_PATH` to point to it):
+0  libKGENCompilerRTShared.so 0x00007f93f344f33b
+1  libKGENCompilerRTShared.so 0x00007f93f344c4a6
+2  libKGENCompilerRTShared.so 0x00007f93f3450127
+3  libc.so.6                  0x00007f93f4d2cdf0
+4  (error)                    0x00007f93e000b5cb
+/usr/local/bin/mojo: error: execution crashed
+To get a symbolicated stack trace, compile your program using `mojo build` with debug info enabled (e.g., `-debug-level=line-tables`) and execute it separately.
+

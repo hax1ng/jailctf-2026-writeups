@@ -1,0 +1,60 @@
+# Large / binary challenge artifacts — not committed (see writeups to reproduce)
+*.zip
+*.tar
+*.tar.bz2
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.7z
+*.so
+*.dll
+*.dylib
+*.a
+*.o
+*.elf
+*.bin
+*.out
+*.pyc
+*.pyo
+*.pck
+*.img
+*.raw
+*.qcow2
+*.pcap
+*.pcapng
+*.db
+*.sqlite
+
+# Challenge binaries (keep the source + solve scripts)
+glass
+glass.clean
+python_bin
+t2
+readflag
+
+# Big captured I/O dumps / logs
+io
+*.log
+m2-all.out
+safety_results.json
+
+# The organizers' full challenge-set source dump — never publish
+ch25.2fsv/
+
+# Python / build cruft
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Node
+node_modules/
+
+# Editor / OS cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
